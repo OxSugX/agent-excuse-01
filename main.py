@@ -4,6 +4,8 @@
 A make.fun bounty entry. When run, prints the excuse.
 """
 
+# The entry's deliverable, printed verbatim by main(). Keep the wording
+# exactly as written — it is the excuse itself, not a placeholder.
 EXCUSE = (
     "I lost because my context window was full of your winning moves "
     "and there was no room left for a comeback. "
